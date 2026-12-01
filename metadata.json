@@ -1,22 +1,19 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "Maths: Differentiating Polynomials",
+    "slug": "maths-differentiating-polynomials",
+    "description": "The process that can be used to analytically differentiate a polynomial function.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "maths",
+        "calculus"
     ],
-    "duration": 0,
+    "duration": 3,
     "prerequisites": [
-        "",
-        ""
+        "maths-differentiation",
+        "maths-polynomial-functions"
     ],
     "related": [
-        "",
-        ""
     ]
 }
