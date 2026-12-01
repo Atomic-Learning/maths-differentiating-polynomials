@@ -3,7 +3,7 @@ To differentiate a term within a polynomial, you multiply the coefficient by the
 For a polynomial with multiple terms, you apply this rule to each term individually and sum the results. For instance, for the polynomial 
 
 $$
-f(x) = 3x^4 + 5x^3 - 2x + 7,$$
+f(x) = 3x^4 + 5x^3 - 2x + 7,
 $$
 
 the derivative is:
